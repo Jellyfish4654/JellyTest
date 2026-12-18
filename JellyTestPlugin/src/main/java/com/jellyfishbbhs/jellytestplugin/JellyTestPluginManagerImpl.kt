@@ -3,11 +3,15 @@ package com.jellyfishbbhs.jellytestplugin
 import com.jellyfishbbhs.jellytest.JellyTestPluginManager
 import com.jellyfishbbhs.jellytest.TestResults
 import com.jellyfishbbhs.jellytest.TestSet
+import java.util.HashMap
 import kotlin.collections.ArrayList
-import kotlin.collections.HashMap
 
 class JellyTestPluginManagerImpl(private val sendTests : (testInfo: OnBotTestTelemetry) -> Unit) : JellyTestPluginManager {
-    var serverUpdates : HashMap<Int, Boolean> = HashMap<Int, Boolean>()
+    var srvUpdates : HashMap<Int, Boolean> = HashMap<Int, Boolean>()
+    override fun getServerUpdates(): HashMap<Int, Boolean> {
+        return srvUpdates;
+    }
+
 
     override fun updateClient(set : TestSet, results: TestResults, isNewTestSet : Boolean){
         val individualTestInfo : ArrayList<IndividualTestTelemetry> =

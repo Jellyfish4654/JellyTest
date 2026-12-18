@@ -22,10 +22,10 @@ object Plugin : Plugin<BasePluginConfig>(JellyTestPluginConfig()){
         if(data !is java.lang.Double){return;}
         when (type) {
             "passTest" -> {
-                manager.serverUpdates.put(data.toInt(), true)
+                manager.srvUpdates.put(data.toInt(), true)
             }
             "failTest" -> {
-                manager.serverUpdates.put(data.toInt(), false)
+                manager.srvUpdates.put(data.toInt(), false)
             }
         }
     }
