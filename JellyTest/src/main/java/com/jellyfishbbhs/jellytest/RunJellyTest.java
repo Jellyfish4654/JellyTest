@@ -9,10 +9,7 @@ import java.util.List;
 
 
 public class RunJellyTest extends OpMode {
-    TestSet[] testSets = {};
-
-
-
+    protected TestSet[] testSets = {};
     enum State{
         MENU,
         SELECTING_TEST_SET,
@@ -38,7 +35,7 @@ public class RunJellyTest extends OpMode {
     int currentTestIndex = 0;
     boolean testRunning = false;
 
-    JellyTestPluginManager testPluginManager;
+    protected JellyTestPluginManager testPluginManager;
     boolean testSetChanged = true;
 
 
