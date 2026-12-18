@@ -201,3 +201,6 @@ $RECYCLE.BIN/
 
 ### VS Code ###
 .vscode/
+
+### script for bumping version -- admin only ###
+bump_version.py

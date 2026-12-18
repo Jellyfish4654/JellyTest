@@ -1,16 +1,15 @@
 package com.jellyfishbbhs.jellytestplugin
 
+import com.jellyfishbbhs.jellytest.JellyTestPluginManager
 import com.jellyfishbbhs.jellytest.TestResults
 import com.jellyfishbbhs.jellytest.TestSet
 import kotlin.collections.ArrayList
 import kotlin.collections.HashMap
 
-class JellyTestPluginManager(
-    private val sendTests : (testInfo: OnBotTestTelemetry) -> Unit
-) {
+class JellyTestPluginManagerImpl(private val sendTests : (testInfo: OnBotTestTelemetry) -> Unit) : JellyTestPluginManager {
     var serverUpdates : HashMap<Int, Boolean> = HashMap<Int, Boolean>()
 
-    fun updateClient(set : TestSet, results: TestResults, isNewTestSet : Boolean){
+    override fun updateClient(set : TestSet, results: TestResults, isNewTestSet : Boolean){
         val individualTestInfo : ArrayList<IndividualTestTelemetry> =
             ArrayList<IndividualTestTelemetry>();
         val testInfo : OnBotTestTelemetry = OnBotTestTelemetry(

@@ -10,7 +10,7 @@ export const config: PluginConfig = {
   packageString: "com.jellyfishbbhs:jellytestplugin:<VERSION>",
   version: "0.0.1",
   pluginsCoreVersion: "1.1.44",
-  author: "4654",
+  author: "Team 4654 Jellyfish",
   manager: "src/manager.ts",
   components: [
     {

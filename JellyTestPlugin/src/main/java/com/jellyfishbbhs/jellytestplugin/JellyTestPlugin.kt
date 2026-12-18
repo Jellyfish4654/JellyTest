@@ -11,7 +11,7 @@ import com.qualcomm.robotcore.eventloop.opmode.OpModeManagerImpl
 open class JellyTestPluginConfig : BasePluginConfig() {}
 
 object Plugin : Plugin<BasePluginConfig>(JellyTestPluginConfig()){
-    val manager = JellyTestPluginManager({ testInfo -> send("testsPacket", testInfo) })
+    val manager = JellyTestPluginManagerImpl({ testInfo -> send("testsPacket", testInfo) })
 
     override fun onNewClient(client: Socket.ClientSocket) {
         sendClient(client, "notRunning", "")
