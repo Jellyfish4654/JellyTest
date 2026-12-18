@@ -1,0 +1,74 @@
+plugins{
+    id 'maven-publish'
+    id 'signing'
+}
+apply plugin: 'com.android.library'
+
+apply from: '../build.dependencies.gradle'
+
+String pluginNamespace = "com.jellyfishbbhs.jellytest"
+String pluginVersion = "0.0.1"
+
+android {
+    namespace = pluginNamespace
+
+    packagingOptions {
+        jniLibs.useLegacyPackaging true
+    }
+
+
+
+    compileSdkVersion 30
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    publishing {
+        singleVariant('release') {
+            withSourcesJar()
+        }
+    }
+}
+
+
+afterEvaluate {
+    publishing {
+        publications {
+            release(MavenPublication) {
+                from components.release
+
+                groupId = pluginNamespace.substring(0,pluginNamespace.lastIndexOf('.'))
+                version = pluginVersion
+                artifactId =  pluginNamespace.substring(pluginNamespace.lastIndexOf('.')+1,pluginNamespace.length())
+
+
+                pom {
+                    description.set("Jelly Test FTC Testing Framework")
+                    name.set("Jelly Test")
+                    url.set("https://jellyfishbbhs.com/")
+
+                    developers {
+                        developer {
+                            id.set("jellyfish")
+                            name.set("Jellileo")
+                            email.set("bbhsrobotics4654@gmail.com")
+                        }
+                    }
+                }
+            }
+        }
+        repositories {
+            if(System.getenv("JELLYTEST_GITHUB_PUBLISH") == "TRUE"){
+                maven(){
+                    //this is stupid, but it's how it'll publish to github on my machine
+                    url = uri(layout.buildDirectory.dir("../../../jellyfish-maven/releases"))
+                }
+            }
+            mavenLocal()
+        }
+    }
+
+    signing {
+        sign(publishing.publications["release"])
+    }
+}

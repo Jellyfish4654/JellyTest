@@ -1,0 +1,14 @@
+pluginManagement {
+    includeBuild("plugin-svelte-assets")
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+        maven{
+            url = uri("https://repo.dairy.foundation/releases")
+        }
+
+    }
+}
+include ':JellyTest'
+include ':JellyTestPlugin'
