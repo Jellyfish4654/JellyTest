@@ -10,6 +10,5 @@ import java.lang.annotation.Target;
 public @interface OnBotTestInfo {
     String testSetName() default "";
     String testName() default "";
-    boolean manualPassFail() default false;
     int repeats() default 1;
 }

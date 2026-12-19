@@ -178,7 +178,7 @@ public class RunJellyTest extends OpMode {
                     }
                 }
             }
-            /*
+
             //update with panels plugin
             HashMap<Integer,Boolean> serverUpdates = testPluginManager.getServerUpdates();
             for(int i : serverUpdates.keySet()){
@@ -189,7 +189,7 @@ public class RunJellyTest extends OpMode {
                 }
                 serverUpdates.remove(i);
 
-            }*/
+            }
             //collect telemetry for the tests
             uiTelemetry.addHeaderLine("Set "+testSetSelected.name);
             uiTelemetry.addHeaderLine(String.format(
@@ -224,7 +224,7 @@ public class RunJellyTest extends OpMode {
             }
 
             //update plugin telemetry
-            //testPluginManager.updateClient(testSetSelected,results, testSetChanged);
+            testPluginManager.updateClient(testSetSelected,results, testSetChanged);
             testSetChanged = false;
 
 

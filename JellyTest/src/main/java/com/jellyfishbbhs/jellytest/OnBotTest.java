@@ -32,7 +32,7 @@ public abstract class OnBotTest implements Runnable {
     }
 
     protected final boolean testIsRunning(){
-        return !Thread.currentThread().isInterrupted() && isRunning;
+        return !Thread.currentThread().isInterrupted() && isRunning && !done;
     }
 
 
@@ -59,10 +59,6 @@ public abstract class OnBotTest implements Runnable {
 
     public int getRepeats(){
         return this.getClass().getAnnotation(OnBotTestInfo.class).repeats();
-    }
-
-    public boolean getManualPassFail(){
-        return this.getClass().getAnnotation(OnBotTestInfo.class).manualPassFail();
     }
 
     public String getTestSetName(){
