@@ -16,4 +16,13 @@ Features:
 - Run individual Tests/Test Sets, or all of them!
 - Autonomous and/or manual approval (you choose)
 
-Read the [docs](https://docs.jellyfishbbhs.com/jellytest/intro)
+Read the [docs](https://docs.jellyfishbbhs.com/jellytest/intro)!
+
+### Contributions
+
+JellyTest is a work in progress, and we'd appreciate your contributions to the codebase and to the docs. 
+To contribute:
+1. Fork this repo (Or JellyDocs if contributing to the docs)
+2. Create a new branch
+3. Do your changes
+4. Create a PR (see [Creating a Pull Request](https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/creating-a-pull-request))
