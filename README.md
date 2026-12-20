@@ -1,6 +1,8 @@
 # JellyTest
+<p align="center">
+    <img alt="Panels Plugin Image" height="210" src="./jellyTestImage.png" width="300"/>
+</p>
 
-<img alt="Panels Plugin Image" height="420" src="./jellyTestImage.png" width="600"/>
 ### JellyTest is an integration testing framework made by Team 4654 Jellyfish.
 
 Has your robot ever broken down in the middle of a competition? Maybe the middle of a match?
