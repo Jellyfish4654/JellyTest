@@ -7,7 +7,7 @@ import java.util.List;
 public class TestTelemetry {
 
     //synchronized because can be written to by tests while being read from in main thread
-    public final List<String> lines = Collections.synchronizedList(new ArrayList<String>());
+    public final List<String> lines = new ArrayList<String>();
     private int progress = 0;
     private boolean clearOnNextAddition = false;
     public int repeatIndex = 0;
@@ -33,13 +33,11 @@ public class TestTelemetry {
     }
 
     public void addData(String dataCaption, Object data){
-        synchronized (lines) {
-            if (clearOnNextAddition) {
-                lines.clear();
-                clearOnNextAddition = false;
-            }
-            lines.add(String.format("%s %s", dataCaption, data.toString()));
+        if (clearOnNextAddition) {
+            lines.clear();
+            clearOnNextAddition = false;
         }
+        lines.add(String.format("%s %s", dataCaption, data.toString()));
     }
 
     /**Emulates the update() function, but doesn't really do anything due to how the main thread reads

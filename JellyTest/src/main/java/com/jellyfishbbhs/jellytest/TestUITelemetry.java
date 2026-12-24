@@ -12,7 +12,7 @@ public class TestUITelemetry {
         this.telemetry = telemetry;
     }
 
-    public synchronized void updateTelemetry(){
+    public void updateTelemetry(){
         for(String headerLine : header.split("\n")){
             telemetry.addLine(headerLine);
         }
@@ -27,7 +27,7 @@ public class TestUITelemetry {
         telemetry.update();
     }
 
-    public synchronized void setFooterControls(String[] controls, String[] actions){
+    public void setFooterControls(String[] controls, String[] actions){
         if(controls.length==actions.length) {
             StringBuilder footerBuilder = new StringBuilder();
             for (int key = 0;key < controls.length;key++) {
@@ -36,27 +36,27 @@ public class TestUITelemetry {
             footer = footerBuilder.toString();
         }
     }
-    public synchronized void setBody(String body){this.body = body;}
-    public synchronized void addBodyLine(String line){
+    public void setBody(String body){this.body = body;}
+    public void addBodyLine(String line){
         body+=line+"\n";
     }
-    public synchronized void addBodyLine(){
+    public void addBodyLine(){
         body+="\n";
     }
-    public synchronized void setHeader(String header){this.header = header;}
-    public synchronized void addHeaderLine(String line){
+    public void setHeader(String header){this.header = header;}
+    public void addHeaderLine(String line){
         header+=line+"\n";
     }
-    public synchronized void addHeaderLine(){header+="\n";}
-    public synchronized void setFooter(String footer){this.footer = footer;}
-    public synchronized void addFooterLine(String line){
+    public void addHeaderLine(){header+="\n";}
+    public void setFooter(String footer){this.footer = footer;}
+    public void addFooterLine(String line){
         footer+=line+"\n";
     }
     public synchronized void addFooterLine(){
         footer+="\n";
     }
 
-    public synchronized void clearAll(){
+    public void clearAll(){
         body = "";
         header = "";
         footer = "";

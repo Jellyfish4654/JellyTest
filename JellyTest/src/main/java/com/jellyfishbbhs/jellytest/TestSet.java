@@ -5,11 +5,11 @@ import java.util.ArrayList;
 /**Class for holding multiple tests for running*/
 public class TestSet {
     public String name;
-    public boolean isAsync;
+    public boolean isParallel;
     private ArrayList<OnBotTest> tests;
-    public TestSet(String name, boolean isAsync){
+    public TestSet(String name, boolean isParallel){
         this.name = name;
-        this.isAsync = isAsync;
+        this.isParallel = isParallel;
         tests = new ArrayList<>();
     }
 

@@ -14,7 +14,7 @@ public class TestResults {
         results = new LinkedHashMap<>();
     }
 
-    public synchronized void addResult(String testSetName, String testName, boolean result){
+    public void addResult(String testSetName, String testName, boolean result){
         if(!results.containsKey(testSetName)){
             results.put(testSetName,new HashMap<>());
         }
