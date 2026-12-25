@@ -8,7 +8,7 @@ export const config: PluginConfig = {
   websiteURL: "",
   mavenURL: "",
   packageString: "com.jellyfishbbhs:jellytestplugin:<VERSION>",
-  version: "0.0.1",
+  version: "0.0.2",
   pluginsCoreVersion: "1.1.44",
   author: "Team 4654 Jellyfish",
   manager: "src/manager.ts",

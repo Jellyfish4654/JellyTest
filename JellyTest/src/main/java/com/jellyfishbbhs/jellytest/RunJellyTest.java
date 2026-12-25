@@ -58,7 +58,7 @@ public class RunJellyTest extends OpMode {
         //FSM
         if (state == State.MENU) {
             runMenu(
-                    String.format("JellyTest v0.0.1\n%s tests loaded -- %s test sets loaded", onBotTests.size(), testSets.length + 1),
+                    String.format("JellyTest v0.0.2\n%s tests loaded -- %s test sets loaded", onBotTests.size(), testSets.length + 1),
                     new String[]{"Run all tests", "Select test to run"},
                     new String[]{"Dpad Up", "Dpad Down", "X/A", "Triangle/Y"},
                     new String[]{"Up", "Down", "Select", "Quit"}

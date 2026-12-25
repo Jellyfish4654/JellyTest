@@ -1,6 +1,6 @@
 {
   "name": "panels-plugin",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "An example of a Panels Plugin",
   "type": "module",
   "scripts": {
