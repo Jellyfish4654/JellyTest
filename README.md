@@ -10,7 +10,7 @@ Has your robot ever broken down in the middle of a competition? Maybe the middle
 Unfortunately, it's happened to us as well. To prevent this from happening, we created **JellyTest**, an integration testing framework. It allows teams to quickly test each subsystem of their robot in parallel and/or sequentially, allowing fast diagnosis and the peace of mind that the robot will work on the field.
 
 Features:
-- Multithreaded (tests can run in parallel)
+- Parallel testing—run tests at the same time to save time
 - Telemetry-based menu **and** Panels Plugin for easy monitoring and control
 - Organization of Tests into Test Sets
 - Run individual Tests/Test Sets, or all of them!
